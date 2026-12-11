@@ -1,0 +1,5 @@
+{
+  "name": "kontur-contracts", "version": "0.1.0", "private": true,
+  "scripts": { "compile": "hardhat compile", "test": "hardhat test", "chain": "hardhat node --hostname 127.0.0.1", "deploy": "hardhat run scripts/deploy.cjs --network localhost" },
+  "devDependencies": { "hardhat": "^2.30.0", "@nomicfoundation/hardhat-ethers": "^3.1.0", "ethers": "^6.16.0", "solc": "0.8.28" }
+}

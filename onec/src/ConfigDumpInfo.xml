@@ -1,0 +1,26 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
+	<ConfigVersions>
+		<Metadata name="CommonModule.КонтурОбмен" id="e4ca8cd7-1717-5193-bf78-92546e7401b5" configVersion="ca6df9be40888643b8eee26e6b3e095b00000000"/>
+		<Metadata name="CommonModule.КонтурОбмен.Module" id="e4ca8cd7-1717-5193-bf78-92546e7401b5.0" configVersion="b943bc2114706c42b176d6ca3df0fbe000000000"/>
+		<Metadata name="Configuration.КонтурУчебный" id="12b74298-bf96-43a8-8116-e3aec48439ef" configVersion="8f7b3ec9bf30d048be34de309b40488300000000"/>
+		<Metadata name="Configuration.КонтурУчебный.ManagedApplicationModule" id="22b43199-7c37-48f6-8e4e-2af9880bfcad.6" configVersion="2198b7810fd80143a1c3cfa4c9fb843a00000000"/>
+		<Metadata name="Constant.ИдентификаторБазы" id="c30e9141-702c-5b27-af14-870045b08837" configVersion="2ec32998a5c9b54897833f899f41f47b00000000"/>
+		<Metadata name="Constant.КлючОбмена" id="61c4c01b-415b-558e-b7f8-d4585f7fa419" configVersion="51970675956a6544a9d434fc7595911600000000"/>
+		<Metadata name="Document.АктВыполненныхРабот" id="0716e3a4-ad13-5e5b-8a82-b3254e540520" configVersion="0999ce95fc02d44aa6e183fe5a8844f700000000">
+			<Metadata name="Document.АктВыполненныхРабот.Attribute.Контрагент" id="0c437987-61d8-589c-9400-3741b76d2fa1"/>
+			<Metadata name="Document.АктВыполненныхРабот.Attribute.ИдентификаторКонтура" id="13f83202-bb0c-5021-8cb7-a40aa539b663"/>
+			<Metadata name="Document.АктВыполненныхРабот.Attribute.СуммаАкта" id="6450246a-fb0a-526d-b9a3-2a1c68b952d7"/>
+			<Metadata name="Document.АктВыполненныхРабот.Attribute.СохраненныйPDF" id="66f081f3-4ed3-56a5-ace6-c59652a658ae"/>
+			<Metadata name="Document.АктВыполненныхРабот.Attribute.ОшибкаОбмена" id="6878712d-d38c-5a15-a85d-b7b55fc6ae64"/>
+			<Metadata name="Document.АктВыполненныхРабот.Attribute.ХешPDF" id="aefc51ba-16a6-5e54-b878-d5f7dad7efe2"/>
+			<Metadata name="Document.АктВыполненныхРабот.Attribute.СтатусКонтура" id="c26ce06c-2bc7-5380-81eb-13a683992159"/>
+			<Metadata name="Document.АктВыполненныхРабот.Attribute.Транзакция" id="c881f0a0-48ca-5d8f-80fe-1813b24b840e"/>
+			<Metadata name="Document.АктВыполненныхРабот.Attribute.СодержаниеРабот" id="dc527409-f876-50e8-b886-c29213af3283"/>
+		</Metadata>
+		<Metadata name="Document.АктВыполненныхРабот.Form.ФормаДокумента" id="9fc9df2d-5762-5325-8545-5592486a2342" configVersion="6cd6f019c6f88d4db36388f8e6f765b300000000"/>
+		<Metadata name="Document.АктВыполненныхРабот.Form.ФормаДокумента.Form" id="9fc9df2d-5762-5325-8545-5592486a2342.0" configVersion="55de4ef844ca1d488f8c1c0ea0b1506900000000"/>
+		<Metadata name="Document.АктВыполненныхРабот.ObjectModule" id="0716e3a4-ad13-5e5b-8a82-b3254e540520.0" configVersion="c6dbcd1fbe61eb448ece36066047535d00000000"/>
+		<Metadata name="Language.Русский" id="c3c12e01-bce7-4112-8f1a-2ffe857383cc" configVersion="e96a9aad87e3a445ac205d813441dbf600000000"/>
+	</ConfigVersions>
+</ConfigDumpInfo>
